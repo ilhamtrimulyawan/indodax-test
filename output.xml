@@ -1,0 +1,700 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0 (Python 3.14.0 on darwin)" generated="20251202 07:54:41.431" rpa="false" schemaversion="3">
+<suite id="s1" name="Mobile Tests" source="/Users/mekari/Downloads/indodax_automation/tests/mobile_tests.robot">
+<kw name="Open Mobile Application" type="SETUP">
+<doc>Open mobile application with Appium</doc>
+<kw name="Open Application" library="AppiumLibrary">
+<arg>${APPIUM_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>app=${APP_PATH}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>autoGrantPermissions=true</arg>
+<arg>noReset=${NO_RESET}</arg>
+<arg>fullReset=${FULL_RESET}</arg>
+<arg>newCommandTimeout=${NEW_CMD_TIMEOUT}</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<kw name="Capture Page Screenshot" library="AppiumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<msg timestamp="20251202 07:54:42.065" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251202 07:54:42.064" endtime="20251202 07:54:42.074"/>
+</kw>
+<msg timestamp="20251202 07:54:42.075" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251202 07:54:42.076" level="FAIL">WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    at param (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:600:14)
+    at param (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:610:14)
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:664:3)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at logger (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/morgan/index.js:144:5)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</msg>
+<status status="FAIL" starttime="20251202 07:54:41.980" endtime="20251202 07:54:42.077"/>
+</kw>
+<status status="FAIL" starttime="20251202 07:54:41.980" endtime="20251202 07:54:42.078"/>
+</kw>
+<test id="s1-t1" name="Mobile - Valid Login" line="22">
+<doc>Should login successfully with valid credentials</doc>
+<tag>positive</tag>
+<tag>smoke</tag>
+<status status="FAIL" starttime="20251202 07:54:42.078" endtime="20251202 07:54:42.079">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t2" name="Mobile - Invalid Login" line="30">
+<doc>Should show error for invalid credentials</doc>
+<tag>negative</tag>
+<status status="FAIL" starttime="20251202 07:54:42.079" endtime="20251202 07:54:42.080">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t3" name="Mobile - Empty Credentials" line="38">
+<doc>Should show error for empty credentials</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.081" endtime="20251202 07:54:42.081">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t4" name="Mobile - Locked Out User" line="46">
+<doc>Should show error for locked out user</doc>
+<tag>negative</tag>
+<tag>security</tag>
+<status status="FAIL" starttime="20251202 07:54:42.082" endtime="20251202 07:54:42.082">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t5" name="Mobile - Username Only" line="54">
+<doc>Should show error for missing password</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.083" endtime="20251202 07:54:42.083">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t6" name="Mobile - Password Only" line="62">
+<doc>Should show error for missing username</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.083" endtime="20251202 07:54:42.084">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t7" name="Mobile - UI Elements Present" line="70">
+<doc>Should see all login page elements</doc>
+<tag>smoke</tag>
+<tag>ui</tag>
+<status status="FAIL" starttime="20251202 07:54:42.084" endtime="20251202 07:54:42.084">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t8" name="Mobile - Problem User Login" line="75">
+<doc>Should login with problem_user</doc>
+<tag>edge</tag>
+<tag>positive</tag>
+<status status="FAIL" starttime="20251202 07:54:42.084" endtime="20251202 07:54:42.085">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t9" name="Mobile - Performance Glitch User" line="83">
+<doc>Should login with performance_glitch_user</doc>
+<tag>performance</tag>
+<tag>positive</tag>
+<status status="FAIL" starttime="20251202 07:54:42.085" endtime="20251202 07:54:42.085">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t10" name="Mobile - Special Characters Username" line="91">
+<doc>Should handle special characters in username</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.086" endtime="20251202 07:54:42.087">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t11" name="Mobile - SQL Injection Attempt" line="99">
+<doc>Should handle SQL injection attempt</doc>
+<tag>negative</tag>
+<tag>security</tag>
+<status status="FAIL" starttime="20251202 07:54:42.092" endtime="20251202 07:54:42.092">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t12" name="Mobile - Very Long Username" line="107">
+<doc>Should handle very long username</doc>
+<tag>edge</tag>
+<tag>negative</tag>
+<status status="FAIL" starttime="20251202 07:54:42.093" endtime="20251202 07:54:42.093">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t13" name="Mobile - Very Long Password" line="116">
+<doc>Should handle very long password</doc>
+<tag>edge</tag>
+<tag>negative</tag>
+<status status="FAIL" starttime="20251202 07:54:42.094" endtime="20251202 07:54:42.095">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t14" name="Mobile - Case Sensitive Username" line="125">
+<doc>Username should be case sensitive</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.096" endtime="20251202 07:54:42.097">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t15" name="Mobile - Case Sensitive Password" line="133">
+<doc>Password should be case sensitive</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.105" endtime="20251202 07:54:42.105">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t16" name="Mobile - Whitespace Username" line="141">
+<doc>Should handle whitespace in username</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.106" endtime="20251202 07:54:42.106">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t17" name="Mobile - Multiple Login Attempts" line="149">
+<doc>Should handle multiple failed login attempts</doc>
+<tag>negative</tag>
+<tag>security</tag>
+<status status="FAIL" starttime="20251202 07:54:42.107" endtime="20251202 07:54:42.107">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t18" name="Mobile - Numeric Username" line="163">
+<doc>Should handle numeric username</doc>
+<tag>negative</tag>
+<tag>validation</tag>
+<status status="FAIL" starttime="20251202 07:54:42.108" endtime="20251202 07:54:42.108">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t19" name="Mobile - Unicode Characters" line="171">
+<doc>Should handle unicode characters</doc>
+<tag>edge</tag>
+<tag>negative</tag>
+<status status="FAIL" starttime="20251202 07:54:42.109" endtime="20251202 07:54:42.110">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<test id="s1-t20" name="Mobile - Rapid Login Attempts" line="179">
+<doc>Should handle rapid login button clicks</doc>
+<tag>negative</tag>
+<tag>performance</tag>
+<status status="FAIL" starttime="20251202 07:54:42.114" endtime="20251202 07:54:42.114">Parent suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)</status>
+</test>
+<kw name="Close Application" library="AppiumLibrary" type="TEARDOWN">
+<doc>Closes the current application and the webdriver session.</doc>
+<kw name="Capture Page Screenshot" library="AppiumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<msg timestamp="20251202 07:54:42.122" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251202 07:54:42.122" endtime="20251202 07:54:42.126"/>
+</kw>
+<msg timestamp="20251202 07:54:42.128" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251202 07:54:42.129" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251202 07:54:42.121" endtime="20251202 07:54:42.131">No application is open</status>
+</kw>
+<status status="FAIL" starttime="20251202 07:54:41.433" endtime="20251202 07:54:42.131">Suite setup failed:
+WebDriverException: Message: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+Stacktrace:
+UnknownCommandError: The requested resource could not be found, or a request was received using an HTTP method that is not supported by the mapped resource.
+    at catch404Handler (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/@appium/base-driver/lib/express/middleware.js:158:49)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:157:13)
+    at Route.dispatch (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/route.js:117:3)
+    at handle (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:435:11)
+    at Layer.handleRequest (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/lib/layer.js:152:17)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:295:15
+    [ Message content over the limit has been removed. ]
+    at trimPrefix (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:342:13)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:297:9
+    at processParams (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:582:12)
+    at next (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/router/index.js:291:5)
+    at /Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/body-parser/lib/read.js:132:5
+    at AsyncResource.runInAsyncScope (node:async_hooks:206:9)
+    at invokeCallback (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:238:16)
+    at done (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:227:7)
+    at IncomingMessage.onEnd (/Users/mekari/.nvm/versions/node/v20.19.2/lib/node_modules/appium/node_modules/raw-body/index.js:287:7)
+    at IncomingMessage.emit (node:events:524:28)
+    at endReadableNT (node:internal/streams/readable:1698:12)
+    at processTicksAndRejections (node:internal/process/task_queues:82:21)
+
+Also suite teardown failed:
+No application is open</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="20" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="0" fail="4" skip="0">edge</stat>
+<stat pass="0" fail="16" skip="0">negative</stat>
+<stat pass="0" fail="2" skip="0">performance</stat>
+<stat pass="0" fail="3" skip="0">positive</stat>
+<stat pass="0" fail="3" skip="0">security</stat>
+<stat pass="0" fail="2" skip="0">smoke</stat>
+<stat pass="0" fail="1" skip="0">ui</stat>
+<stat pass="0" fail="8" skip="0">validation</stat>
+</tag>
+<suite>
+<stat pass="0" fail="20" skip="0" id="s1" name="Mobile Tests">Mobile Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20251202 07:54:42.075" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251202 07:54:42.128" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>

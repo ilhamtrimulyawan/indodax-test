@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 6.0 (Python 3.9.6 on darwin)" generated="20251128 13:34:07.568" rpa="false" schemaversion="3">
+<suite id="s1" name="Mobile Tests" source="/Users/mekari/Downloads/indodax_automation/tests/mobile_tests.robot">
+<kw name="Open Application" library="AppiumLibrary" type="SETUP">
+<arg>http://localhost:4723/wd/hub</arg>
+<arg>platformName=Android</arg>
+<arg>deviceName=emulator-5554</arg>
+<arg>app=/path/to/SauceDemo.apk</arg>
+<arg>automationName=UiAutomator2</arg>
+<doc>Opens a new application to given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.1/cli/args/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | no     | alias             |
+| strict_ssl          | No     | allows you to send commands to an invalid certificate host like a self-signed one. |</doc>
+<msg timestamp="20251128 13:34:07.907" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d340&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<msg timestamp="20251128 13:34:07.908" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d520&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<msg timestamp="20251128 13:34:07.909" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d820&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<kw name="Capture Page Screenshot" library="AppiumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<msg timestamp="20251128 13:34:07.912" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251128 13:34:07.911" endtime="20251128 13:34:07.948"/>
+</kw>
+<msg timestamp="20251128 13:34:07.949" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251128 13:34:07.949" level="FAIL">MaxRetryError: HTTPConnectionPool(host='localhost', port=4723): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417dfd0&gt;: Failed to establish a new connection: [Errno 61] Connection refused'))</msg>
+<status status="FAIL" starttime="20251128 13:34:07.899" endtime="20251128 13:34:07.949"/>
+</kw>
+<test id="s1-t1" name="Mobile - Launch and Login" line="8">
+<status status="FAIL" starttime="20251128 13:34:07.949" endtime="20251128 13:34:07.950">Parent suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='localhost', port=4723): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417dfd0&gt;: Failed to establish a new connection: [Errno 61] Connection refused'))</status>
+</test>
+<kw name="Close Application" library="AppiumLibrary" type="TEARDOWN">
+<doc>Closes the current application and also close webdriver session.</doc>
+<kw name="Capture Page Screenshot" library="AppiumLibrary">
+<doc>Takes a screenshot of the current page and embeds it into the log.</doc>
+<msg timestamp="20251128 13:34:07.951" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251128 13:34:07.951" endtime="20251128 13:34:07.951"/>
+</kw>
+<msg timestamp="20251128 13:34:07.952" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251128 13:34:07.952" level="FAIL">No application is open</msg>
+<status status="FAIL" starttime="20251128 13:34:07.950" endtime="20251128 13:34:07.953">No application is open</status>
+</kw>
+<status status="FAIL" starttime="20251128 13:34:07.570" endtime="20251128 13:34:07.953">Suite setup failed:
+MaxRetryError: HTTPConnectionPool(host='localhost', port=4723): Max retries exceeded with url: /wd/hub/session (Caused by NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417dfd0&gt;: Failed to establish a new connection: [Errno 61] Connection refused'))
+
+Also suite teardown failed:
+No application is open</status>
+</suite>
+<statistics>
+<total>
+<stat pass="0" fail="1" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat pass="0" fail="1" skip="0" id="s1" name="Mobile Tests">Mobile Tests</stat>
+</suite>
+</statistics>
+<errors>
+<msg timestamp="20251128 13:34:07.907" level="WARN">Retrying (Retry(total=2, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d340&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<msg timestamp="20251128 13:34:07.908" level="WARN">Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d520&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<msg timestamp="20251128 13:34:07.909" level="WARN">Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NewConnectionError('&lt;urllib3.connection.HTTPConnection object at 0x10417d820&gt;: Failed to establish a new connection: [Errno 61] Connection refused')': /wd/hub/session</msg>
+<msg timestamp="20251128 13:34:07.949" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+<msg timestamp="20251128 13:34:07.952" level="WARN">Keyword 'Capture Page Screenshot' could not be run on failure: No application is open</msg>
+</errors>
+</robot>

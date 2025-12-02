@@ -1,0 +1,16 @@
+[38;5;112m[Appium][0m Welcome to Appium v3.1.1 (REV c92adb3c479d70bb29f4399a808c972ef41510e7)
+[38;5;112m[Appium][0m The autodetected Appium home path: /Users/mekari/.appium
+[38;5;112m[Appium][0m Attempting to load driver uiautomator2...
+[38;5;112m[Appium][0m Attempting to load driver xcuitest...
+[38;5;112m[Appium][0m Requiring driver at /Users/mekari/.appium/node_modules/appium-uiautomator2-driver/build/index.js
+[38;5;112m[Appium][0m Requiring driver at /Users/mekari/.appium/node_modules/appium-xcuitest-driver/build/index.js
+[38;5;112m[Appium][0m AndroidUiautomator2Driver has been successfully loaded in 1.397s
+[38;5;112m[Appium][0m XCUITestDriver has been successfully loaded in 2.891s
+[38;5;112m[Appium][0m Appium REST http interface listener started on http://0.0.0.0:4723
+[38;5;112m[Appium][0m You can provide the following URLs in your client code to connect to this server:
+	http://127.0.0.1:4723/ (only accessible from the same host)
+	http://192.168.100.109:4723/
+[38;5;112m[Appium][0m Available drivers:
+[38;5;112m[Appium][0m   - uiautomator2@6.3.0 (automationName 'UiAutomator2')
+[38;5;112m[Appium][0m   - xcuitest@10.8.4 (automationName 'XCUITest')
+[38;5;112m[Appium][0m No plugins have been installed. Use the "appium plugin" command to install the one(s) you want to use.
