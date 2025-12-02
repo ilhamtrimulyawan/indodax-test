@@ -1,3 +1,7 @@
+# Result
+<img width="868" height="765" alt="image" src="https://github.com/user-attachments/assets/7f018062-06bc-4dc5-ab21-272221aeca8c" />
+<img width="865" height="592" alt="image" src="https://github.com/user-attachments/assets/1e86ca87-7f6d-4648-98a4-029ef28ee277" />
+
 # Indodax Automation Testing Framework
 
 Comprehensive test automation framework for Web, Mobile, and API testing using Robot Framework.
